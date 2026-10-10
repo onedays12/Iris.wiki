@@ -12,7 +12,7 @@
 - [[P2P 级联（Cascade）]] SMB link / TCP connect、链式拓扑与路由
 - [[隧道与代理]] SOCKS5、端口转发、反向映射、HTTP/UDP 代理
 - [[操作员客户端]] 界面盘点、控制台、文件传输、主题与 i18n
-- [[BOF 与插件系统]] BOF 执行模型、插件 schema v2、内置插件、MCP
+- [[BOF 与插件系统]] BOF 执行模型、插件 schema v3、内置插件、MCP
 - [[通信协议与加密]] 心跳格式、密钥派生、任务帧、级联帧、HTTP transform
 - [[已知限制与 FAQ]] 实现边界、规划中的能力、常见问题
 - [[BOF 开发指南]] BOF SDK、三模式调试、编码陷阱、boflint 门禁
